@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário MIRA Performance</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0d3b66 0%, #1a5490 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .logo-container {
+            text-align: center;
+            margin-bottom: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .logo-container img {
+            max-width: 250px;
+            height: auto;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #0d3b66;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #f77f00;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #f77f00;
+        }
+
+        .section h2 {
+            color: #0d3b66;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #f77f00;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #f77f00 0%, #ff9500 100%);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(247, 127, 0, 0.3);
+        }
+
+        .required {
+            color: #f77f00;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <img src="https://cdn.abacus.ai/images/0c2dc5e7-cd39-4220-930b-1d2eb845099e.png" alt="MIRA Performance Logo">
+    </div>
+
+    <div class="container">
+        <h1>Questionário de Avaliação</h1>
+        <p class="subtitle">Vamos conhecer você e seus objetivos na corrida!</p>
+
+        <form action="https://formsubmit.co/miraperformancee@gmail.com" method="POST">
+            <!-- FormSubmit Configuration -->
+            <input type="hidden" name="_subject" value="Nova Resposta - Questionário MIRA Performance">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none">
+
+            <!-- Seção 1: Dados Pessoais -->
+            <div class="section">
+                <h2>1. Dados Pessoais</h2>
+
+                <div class="form-group">
+                    <label>Nome Completo <span class="required">*</span></label>
+                    <input type="text" name="nome_completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email <span class="required">*</span></label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Telefone/WhatsApp <span class="required">*</span></label>
+                    <input type="tel" name="telefone" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Idade <span class="required">*</span></label>
+                    <input type="number" name="idade" min="1" max="120" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Cidade/Estado <span class="required">*</span></label>
+                    <input type="text" name="cidade_estado" required>
+                </div>
+            </div>
+
+            <!-- Seção 2: Histórico de Corrida -->
+            <div class="section">
+                <h2>2. Histórico de Corrida</h2>
+
+                <div class="form-group">
+                    <label>Há quanto tempo você corre? <span class="required">*</span></label>
+                    <select name="tempo_corrida" required>
+                        <option value="">Selecione...</option>
+                        <option value="iniciante">Iniciante (menos de 6 meses)</option>
+                        <option value="6-12meses">6 meses a 1 ano</option>
+                        <option value="1-2anos">1 a 2 anos</option>
+                        <option value="2-5anos">2 a 5 anos</option>
+                        <option value="5+anos">Mais de 5 anos</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Qual sua frequência semanal atual de treinos?</label>
+                    <select name="frequencia_atual">
+                        <option value="">Selecione...</option>
+                        <option value="nao-treino">Não treino regularmente</option>
+                        <option value="1-2x">1 a 2 vezes por semana</option>
+                        <option value="3-4x">3 a 4 vezes por semana</option>
+                        <option value="5-6x">5 a 6 vezes por semana</option>
+                        <option value="7+x">7 ou mais vezes por semana</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Qual a distância média dos seus treinos atuais?</label>
+                    <input type="text" name="distancia_media" placeholder="Ex: 5km, 10km, varia...">
+                </div>
+
+                <div class="form-group">
+                    <label>Já participou de provas? Se sim, quais distâncias?</label>
+                    <textarea name="historico_provas" placeholder="Ex: 5km, 10km, meia maratona, maratona..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Qual seu melhor tempo em cada distância? (se aplicável)</label>
+                    <textarea name="melhores_tempos" placeholder="Ex: 5km - 25min, 10km - 52min..."></textarea>
+                </div>
+            </div>
+
+            <!-- Seção 3: Objetivos -->
+            <div class="section">
+                <h2>3. Objetivos</h2>
+
+                <div class="form-group">
+                    <label>Qual seu principal objetivo com a corrida? <span class="required">*</span></label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="radio" name="objetivo_principal" value="melhorar-saude" required>
+                            <label>Melhorar a saúde e condicionamento físico</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="objetivo_principal" value="perder-peso" required>
+                            <label>Perder peso</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="objetivo_principal" value="completar-prova" required>
+                            <label>Completar uma prova específica</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="objetivo_principal" value="melhorar-tempo" required>
+                            <label>Melhorar meu tempo/performance</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="objetivo_principal" value="competir" required>
+                            <label>Competir em alto nível</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="objetivo_principal" value="outro" required>
+                            <label>Outro</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Tem alguma prova específica como meta? Se sim, qual e quando?</label>
+                    <textarea name="prova_meta" placeholder="Ex: Maratona de São Paulo em maio de 2026"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Qual distância você gostaria de focar no treinamento?</label>
+                    <select name="distancia_foco">
+                        <option value="">Selecione...</option>
+                        <option value="5km">5km</option>
+                        <option value="10km">10km</option>
+                        <option value="15km">15km</option>
+                        <option value="21km">Meia Maratona (21km)</option>
+                        <option value="42km">Maratona (42km)</option>
+                        <option value="ultra">Ultra Maratona</option>
+                        <option value="trail">Trail Running</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Seção 4: Disponibilidade -->
+            <div class="section">
+                <h2>4. Disponibilidade</h2>
+
+                <div class="form-group">
+                    <label>Quantos dias por semana você pode treinar? <span class="required">*</span></label>
+                    <select name="dias_disponiveis" required>
+                        <option value="">Selecione...</option>
+                        <option value="2">2 dias</option>
+                        <option value="3">3 dias</option>
+                        <option value="4">4 dias</option>
+                        <option value="5">5 dias</option>
+                        <option value="6">6 dias</option>
+                        <option value="7">7 dias</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Qual período do dia você prefere treinar?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="periodo_manha" value="sim">
+                            <label>Manhã</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="periodo_tarde" value="sim">
+                            <label>Tarde</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="periodo_noite" value="sim">
+                            <label>Noite</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Onde você costuma treinar?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="local_rua" value="sim">
+                            <label>Rua/Asfalto</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="local_parque" value="sim">
+                            <label>Parque/Terra</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="local_pista" value="sim">
+                            <label>Pista de atletismo</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" name="local_esteira" value="sim">
+                            <label>Esteira</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seção 5: Saúde -->
+            <div class="section">
+                <h2>5. Saúde</h2>
+
+                <div class="form-group">
+                    <label>Possui alguma lesão atual ou histórico de lesões?</label>
+                    <textarea name="historico_lesoes" placeholder="Descreva lesões passadas ou atuais..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Possui alguma condição de saúde que devemos saber?</label>
+                    <textarea name="condicoes_saude" placeholder="Ex: problemas cardíacos, diabetes, asma..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Está liberado(a) por um médico para praticar atividade física?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="radio" name="liberacao_medica" value="sim">
+                            <label>Sim</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="liberacao_medica" value="nao">
+                            <label>Não</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="liberacao_medica" value="nao-consultei">
+                            <label>Não consultei ainda</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seção 6: Equipamentos -->
+            <div class="section">
+                <h2>6. Equipamentos</h2>
+
+                <div class="form-group">
+                    <label>Possui relógio GPS/monitor de frequência cardíaca?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="radio" name="possui_relogio" value="sim">
+                            <label>Sim</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="possui_relogio" value="nao">
+                            <label>Não</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Se sim, qual modelo?</label>
+                    <input type="text" name="modelo_relogio" placeholder="Ex: Garmin Forerunner 245, Apple Watch...">
+                </div>
+
+                <div class="form-group">
+                    <label>Possui tênis adequado para corrida?</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="radio" name="possui_tenis" value="sim">
+                            <label>Sim</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="radio" name="possui_tenis" value="nao">
+                            <label>Não</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seção 7: Informações Adicionais -->
+            <div class="section">
+                <h2>7. Informações Adicionais</h2>
+
+                <div class="form-group">
+                    <label>Pratica outras atividades físicas? Quais?</label>
+                    <textarea name="outras_atividades" placeholder="Ex: musculação, natação, ciclismo..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Há algo mais que gostaria de compartilhar sobre você ou seus objetivos?</label>
+                    <textarea name="informacoes_extras" placeholder="Conte-nos mais sobre você..."></textarea>
+                </div>
+            </div>
+
+            <button type="submit">Enviar Questionário</button>
+        </form>
+    </div>
+</body>
+</html>
